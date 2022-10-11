@@ -1,0 +1,3 @@
+The greybox is based upon the [2D Top Down Layout](https://github.com/GavinKWade01/DepthsOfMadness/wiki/2D-Top-Down-Layout).  There were some changes from the 2D layout that were created in order to keep the fast deathmatch pacing. The changes included slightly downsizing the level which mostly affected the upper floor with removing a shallow water pool as well as a few pillars. 
+
+[![YouTube Thumbnail](https://yt-embed.herokuapp.com/embed?v=_vNPa7dU-kY)](https://www.youtube.com/watch?v=_vNPa7dU-kY)
