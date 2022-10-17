@@ -9,6 +9,7 @@ This version of the map is based upon the feedback given from the first playtest
 ***
 ## After:
 ***
-![GreyboxIterationA1](https://user-images.githubusercontent.com/94082783/196243463-f6b370cb-def0-440d-8163-57bd30591517.PNG)
-![GreyboxIterationB1](https://user-images.githubusercontent.com/94082783/196243475-fbc47c41-bf6a-4e31-a9fd-cb450f6d0c6c.PNG)
-![GreyboxIterationC1](https://user-images.githubusercontent.com/94082783/196243490-fdc3c53d-10b7-4b9b-a654-904e78790341.PNG)
+
+![GreyboxIterationA2](https://user-images.githubusercontent.com/94082783/196243545-2e432721-2bb5-4507-997b-518e3abce8e4.PNG)
+![GreyboxIterationB2](https://user-images.githubusercontent.com/94082783/196243548-73a61548-ca83-4d5b-9e31-7b1df4a793aa.PNG)
+![GreyboxIterationC2](https://user-images.githubusercontent.com/94082783/196243560-b32a063f-cc73-4f95-9c22-f6b42a53478b.PNG)
