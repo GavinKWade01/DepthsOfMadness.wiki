@@ -14,7 +14,7 @@ Full Cover Height - 32 high
 Easy Jump Height - 16 high
 ***
 
-Map Jump Height - 32 high
+Max Jump Height - 32 high
 ***
 
 Rocket Jump Height - 80 high
